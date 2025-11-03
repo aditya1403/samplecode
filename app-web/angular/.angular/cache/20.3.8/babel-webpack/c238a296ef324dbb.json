@@ -1,0 +1,1 @@
+{"ast":null,"code":"/**\n * LineOffset is used to calculate the correct line number.\n * Line number will be calculated for a field in a table.\n */\nexport class LineOffset {}","map":null,"metadata":{},"sourceType":"module","externalDependencies":[]}

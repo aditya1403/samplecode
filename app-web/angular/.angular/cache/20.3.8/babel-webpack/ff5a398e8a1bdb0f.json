@@ -1,0 +1,1 @@
+{"ast":null,"code":"import { Overlay } from \"./overlay\";\nexport class Window extends Overlay {}","map":null,"metadata":{},"sourceType":"module","externalDependencies":[]}
